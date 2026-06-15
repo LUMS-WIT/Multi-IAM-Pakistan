@@ -1,0 +1,3 @@
+[submodule "GCAM-Pakistan"]
+	path = GCAM-Pakistan
+	url = https://github.com/hassaniazi/gcam-pakistan

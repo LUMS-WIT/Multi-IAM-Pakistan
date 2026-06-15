@@ -24,7 +24,7 @@ Multi-IAM-Pakistan/
 │   │   ├── __init__.py
 │   │   └── legacy/                                        # inherited MESSAGEix-GLOBIOM ENGAGE reporting code (IAMC output)
 │   └── output/                                            # generated IAMC report files (timestamped)
-└── GCAM-Pakistan/                                         
+└── GCAM-Pakistan/                                         # git submodule → https://github.com/hassaniazi/gcam-pakistan @ 4f7e219
 ```
 
 ## MESSAGEix-Pakistan
@@ -53,5 +53,15 @@ GAMS must be installed separately. Please consult https://docs.messageix.org/en/
 ### Provenance and attribution
 
 MESSAGEix-Pakistan is built on the `message_ix` and `ixmp` framework developed by IIASA. Please cite `message_ix` (Huppmann et al., 2019, *Environmental Modelling & Software*) and acknowledge GAMS alongside any use of this repository.
+
+## GCAM-Pakistan
+
+`GCAM-Pakistan/` is a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) pointing to [`hassaniazi/gcam-pakistan`](https://github.com/hassaniazi/gcam-pakistan), pinned to commit [`4f7e219`](https://github.com/hassaniazi/gcam-pakistan/commit/4f7e219ac6bfe0a6fa4caf0d4dc87c1b3d55ffea).
+
+After cloning this repository, initialise and populate the submodule with:
+
+```bash
+git submodule update --init --recursive
+```
 
 ## GCAM-Pakistan
