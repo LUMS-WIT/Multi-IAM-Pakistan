@@ -64,4 +64,3 @@ After cloning this repository, initialise and populate the submodule with:
 git submodule update --init --recursive
 ```
 
-## GCAM-Pakistan
