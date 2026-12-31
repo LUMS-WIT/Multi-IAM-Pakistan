@@ -1,3 +1,6 @@
 [submodule "GCAM-Pakistan"]
 	path = GCAM-Pakistan
 	url = https://github.com/hassaniazi/gcam-pakistan
+[submodule "message-ix-models-IRB"]
+	path = message-ix-models-IRB
+	url = https://github.com/LUMS-WIT/message-ix-models-IRB.git
